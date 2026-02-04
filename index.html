@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Even or Odd</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="hero">
+        <p class="kicker">Quick Playground</p>
+        <h1>Even or Odd</h1>
+        <p class="sub">Pick your side, choose a number, and see if you beat the computer.</p>
+      </header>
+
+      <section class="card">
+        <div class="field">
+          <label for="choice">Your pick</label>
+          <div class="choices" role="group" aria-labelledby="choice">
+            <button type="button" class="chip" data-choice="even">Even</button>
+            <button type="button" class="chip" data-choice="odd">Odd</button>
+          </div>
+          <p class="hint" id="choice-hint">Choose one to start.</p>
+        </div>
+
+        <div class="field">
+          <label for="number">Your number (0-10)</label>
+          <input id="number" type="number" min="0" max="10" value="0" />
+        </div>
+
+        <div class="actions">
+          <button id="play" class="primary" type="button">Play Round</button>
+          <button id="reset" class="ghost" type="button">Reset</button>
+        </div>
+      </section>
+
+      <section class="result" aria-live="polite">
+        <h2>Round Result</h2>
+        <div class="result-grid">
+          <div>
+            <p class="label">Computer chose</p>
+            <p class="value" id="computer">-</p>
+          </div>
+          <div>
+            <p class="label">Total</p>
+            <p class="value" id="total">-</p>
+          </div>
+          <div>
+            <p class="label">Winner</p>
+            <p class="value" id="winner">-</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
